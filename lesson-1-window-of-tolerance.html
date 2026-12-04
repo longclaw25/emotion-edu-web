@@ -52,11 +52,15 @@
     <section class="card video-card" aria-labelledby="video-heading">
       <h2 class="section-title" id="video-heading">一、觀看影片</h2>
       <p class="section-desc">觀看時可以留意：主角「伊班仁」為什麼突然失控？什麼是「身心容納之窗」？</p>
+      <div id="local-file-notice" class="local-file-notice" hidden>
+        <strong>小提醒：</strong>目前是直接開啟電腦檔案（<code>file://</code>），YouTube 會因安全限制出現「錯誤 153」而無法內嵌播放。請改為雙擊資料夾內的 <strong>開啟網頁預覽.bat</strong>，或點右下角連結在新分頁觀看影片。
+      </div>
       <div class="video-frame">
         <iframe
-          src="https://www.youtube-nocookie.com/embed/ZQnMlFCHJLA?rel=0"
+          src="https://www.youtube.com/embed/ZQnMlFCHJLA?rel=0"
           title="情緒起伏大，該怎麼辦？看動畫，學習情緒調節的三大技巧｜兒福聯盟 X 臺灣吧"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen
         ></iframe>
       </div>

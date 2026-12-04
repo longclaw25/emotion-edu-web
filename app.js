@@ -25,6 +25,11 @@
   const printBtn = document.getElementById("print-btn");
   const clearAllBtn = document.getElementById("clear-all-btn");
   const exportToast = document.getElementById("export-toast");
+  const localFileNotice = document.getElementById("local-file-notice");
+
+  if (localFileNotice && window.location.protocol === "file:") {
+    localFileNotice.hidden = false;
+  }
 
   const questionItems = Array.from(document.querySelectorAll(".question-item"));
   let isGraded = false;

@@ -68,11 +68,15 @@
     <section class="card video-card" aria-labelledby="video-heading">
       <h2 class="section-title" id="video-heading">步驟一：觀看影片</h2>
       <p class="section-desc">觀看時可以留意：什麼是「杏仁核挾持」？為什麼影片說「先不要討厭情緒」？</p>
+      <div id="local-file-notice" class="local-file-notice" hidden>
+        <strong>小提醒：</strong>目前是直接開啟電腦檔案（<code>file://</code>），YouTube 會因安全限制出現「錯誤 153」而無法內嵌播放。請改為雙擊資料夾內的 <strong>開啟網頁預覽.bat</strong>，或點右下角連結在新分頁觀看影片。
+      </div>
       <div class="video-frame">
         <iframe
-          src="https://www.youtube-nocookie.com/embed/NxhtZmOkWbY?rel=0"
+          src="https://www.youtube.com/embed/NxhtZmOkWbY?rel=0"
           title="當情緒升起，你控制得住嗎？先不要討厭情緒，三隻小豬實戰給你看｜青春愛讀書"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen
         ></iframe>
       </div>

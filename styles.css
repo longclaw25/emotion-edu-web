@@ -277,6 +277,25 @@ a:hover {
 }
 
 /* 影片區塊 */
+.local-file-notice {
+  margin-bottom: 14px;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background-color: var(--review-bg);
+  border: 1px solid var(--review-border);
+  color: var(--review-text);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.local-file-notice code {
+  font-family: Consolas, monospace;
+  font-size: 0.88rem;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
 .video-frame {
   position: relative;
   width: 100%;
