@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>情緒起伏大，該怎麼辦？認識身心容納之窗｜情緒教育學習單</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-sage">
+  <main
+    class="page-wrap"
+    data-lesson-id="lesson1_window_of_tolerance"
+    data-lesson-title="情緒起伏大，該怎麼辦？認識身心容納之窗"
+  >
+    <nav class="top-nav" aria-label="頁面導覽">
+      <a class="back-link" href="index.html">← 返回雙版本導覽</a>
+      <span class="audience-tag">國小高年級・情緒覺察與調節</span>
+    </nav>
+
+    <header class="lesson-header">
+      <span class="lesson-eyebrow">學習單元一</span>
+      <h1>情緒起伏大，該怎麼辦？認識「身心容納之窗」</h1>
+      <p class="lesson-subtitle">
+        請先找一個安靜舒服的姿勢，專心看完這支約 5 分鐘的動畫，再回答底下的 4 題選擇題與 1 題心情省思。
+      </p>
+    </header>
+
+    <!-- 學生基本資料（選填） -->
+    <section class="card" aria-labelledby="student-info-heading">
+      <h2 class="section-title" id="student-info-heading">基本資料（選填）</h2>
+      <p class="section-desc">如果老師需要收回學習單，可以先填寫班級、座號與姓名。</p>
+      <div class="student-info-grid">
+        <div class="field-group">
+          <label for="student-class">班級</label>
+          <input id="student-class" type="text" placeholder="例如：五年甲班" autocomplete="off" />
+        </div>
+        <div class="field-group">
+          <label for="student-no">座號</label>
+          <input id="student-no" type="text" placeholder="例如：12" autocomplete="off" />
+        </div>
+        <div class="field-group">
+          <label for="student-name">姓名</label>
+          <input id="student-name" type="text" placeholder="請輸入姓名" autocomplete="off" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 影片觀看區 -->
+    <section class="card video-card" aria-labelledby="video-heading">
+      <h2 class="section-title" id="video-heading">一、觀看影片</h2>
+      <p class="section-desc">觀看時可以留意：主角「伊班仁」為什麼突然失控？什麼是「身心容納之窗」？</p>
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/ZQnMlFCHJLA?rel=0"
+          title="情緒起伏大，該怎麼辦？看動畫，學習情緒調節的三大技巧｜兒福聯盟 X 臺灣吧"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="video-meta">
+        <span>影片來源：兒福聯盟 × 臺灣吧（片長 5 分 08 秒）</span>
+        <a href="https://www.youtube.com/watch?v=ZQnMlFCHJLA" target="_blank" rel="noopener noreferrer">
+          若無法播放，點此在 YouTube 開啟 ↗
+        </a>
+      </div>
+      <label class="watch-check">
+        <input type="checkbox" id="watch-done" />
+        <span>我已經專心看完影片，準備好開始思考問題了</span>
+      </label>
+    </section>
+
+    <!-- 閱讀四層次選擇題 -->
+    <section class="card" aria-labelledby="quiz-heading">
+      <h2 class="section-title" id="quiz-heading">二、想一想：閱讀四層次選擇題</h2>
+      <p class="section-desc">共有 4 題，請先全部選好答案後，再按下底下的「送出選擇題並看解析」。</p>
+
+      <!-- Q1：提取訊息 -->
+      <div
+        class="question-item"
+        data-q-name="q1"
+        data-level="提取訊息"
+        data-answer="B"
+        data-explanation="在「身心容納之窗」內並不是完全沒有情緒，而是我們能承受壓力、保持彈性與平衡，這時候的大腦最能冷靜思考，也能和同學好好互動。"
+      >
+        <div class="question-meta">
+          <span class="q-number">第 1 題</span>
+          <span class="level-badge">第一層次・提取訊息</span>
+        </div>
+        <p class="question-stem">
+          影片中提到每個人都有一個「身心容納之窗」。當我們處在「容納之窗裡面」時，身心通常會呈現什麼狀態？
+        </p>
+        <div class="options-list">
+          <label class="option-label">
+            <input type="radio" name="q1" value="A" />
+            <span class="option-code">A.</span>
+            <span>完全不會有任何生氣、緊張或難過的情緒</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q1" value="B" />
+            <span class="option-code">B.</span>
+            <span>身心相對平穩，能夠理性思考、專注學習與好好互動</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q1" value="C" />
+            <span class="option-code">C.</span>
+            <span>腦袋一片空白、覺得很無力，只想躲起來睡覺</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q1" value="D" />
+            <span class="option-code">D.</span>
+            <span>隨時都處於非常亢奮、忍不住想跟別人爭吵的狀態</span>
+          </label>
+        </div>
+        <div class="q-feedback" role="status"></div>
+      </div>
+
+      <!-- Q2：直接推論 -->
+      <div
+        class="question-item"
+        data-q-name="q2"
+        data-level="直接推論"
+        data-answer="B"
+        data-explanation="情緒突然「大暴走」或「當機」，往往不是因為單一一件小事，而是課業、期待、不被理解等多種壓力不斷累積，讓身心超載而跳出了容納之窗。"
+      >
+        <div class="question-meta">
+          <span class="q-number">第 2 題</span>
+          <span class="level-badge">第二層次・直接推論</span>
+        </div>
+        <p class="question-stem">
+          故事裡的主角「伊班仁」為什麼會在上課時突然「脫窗」、全身冒出黑氣？最可能的原因是什麼？
+        </p>
+        <div class="options-list">
+          <label class="option-label">
+            <input type="radio" name="q2" value="A" />
+            <span class="option-code">A.</span>
+            <span>他只是故意想要搗蛋，吸引全班同學的注意</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q2" value="B" />
+            <span class="option-code">B.</span>
+            <span>因為課業、家人期待與人際等壓力不斷累積，超過了身心能負荷的範圍</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q2" value="C" />
+            <span class="option-code">C.</span>
+            <span>因為教室裡太悶熱，讓他覺得身體不舒服</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q2" value="D" />
+            <span class="option-code">D.</span>
+            <span>因為他早上起晚了，單純覺得很想睡覺</span>
+          </label>
+        </div>
+        <div class="q-feedback" role="status"></div>
+      </div>
+
+      <!-- Q3：詮釋整合 -->
+      <div
+        class="question-item"
+        data-q-name="q3"
+        data-level="詮釋整合"
+        data-answer="C"
+        data-explanation="這支動畫想告訴我們，情緒起伏或暫時「脫窗」是每個人都可能遇到的正常大腦反應，不需要責怪自己；學會先看見情緒、使用適合自己的調節方法，並適時求助，就能慢慢穩住自己。"
+      >
+        <div class="question-meta">
+          <span class="q-number">第 3 題</span>
+          <span class="level-badge">第三層次・詮釋整合</span>
+        </div>
+        <p class="question-stem">
+          看完這支動畫，影片想透過「身心容納之窗」與「脫窗」的比喻，傳達哪一個最重要的觀念？
+        </p>
+        <div class="options-list">
+          <label class="option-label">
+            <input type="radio" name="q3" value="A" />
+            <span class="option-code">A.</span>
+            <span>情緒起伏大代表自己很脆弱，應該把情緒藏起來不讓人知道</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q3" value="B" />
+            <span class="option-code">B.</span>
+            <span>只有大人能處理壓力，小朋友自己沒辦法調整情緒</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q3" value="C" />
+            <span class="option-code">C.</span>
+            <span>壓力過大導致情緒失控是大腦與身心的自然反應，透過覺察與調節方法，我們可以把自己拉回平穩狀態</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q3" value="D" />
+            <span class="option-code">D.</span>
+            <span>只要完全不要面對課業和考試，就永遠不會遇到情緒困擾</span>
+          </label>
+        </div>
+        <div class="q-feedback" role="status"></div>
+      </div>
+
+      <!-- Q4：比較評估 -->
+      <div
+        class="question-item"
+        data-q-name="q4"
+        data-level="比較評估"
+        data-answer="C"
+        data-explanation="大聲罵人（過度激發）或直接封閉逃避（低度激發）都容易讓情況更糟；先覺察自己快超出容納之窗，用深呼吸或短暫離開現場讓身心回穩，再理性溝通，是最健康且有效的方式。"
+      >
+        <div class="question-meta">
+          <span class="q-number">第 4 題</span>
+          <span class="level-badge">第四層次・比較評估</span>
+        </div>
+        <p class="question-stem">
+          小宇這週準備月考壓力很大，今天分組討論時同學又否定他的想法，他覺得胸口發熱、快要氣到拍桌子了。依據影片的情緒調節精神，以下哪一種做法最合適？
+        </p>
+        <div class="options-list">
+          <label class="option-label">
+            <input type="radio" name="q4" value="A" />
+            <span class="option-code">A.</span>
+            <span>馬上大聲罵回去，把怒氣全部發洩在同學身上才會舒服</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q4" value="B" />
+            <span class="option-code">B.</span>
+            <span>假裝沒事把怒氣硬吞下去，心裡決定以後再也不跟大家說話</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q4" value="C" />
+            <span class="option-code">C.</span>
+            <span>先察覺自己快要「脫窗」了，暫停一下做幾次深呼吸或去喝口水冷靜，等回到平穩狀態再好好說出想法</span>
+          </label>
+          <label class="option-label">
+            <input type="radio" name="q4" value="D" />
+            <span class="option-code">D.</span>
+            <span>直接跑出教室不參加討論，讓組員自己想辦法</span>
+          </label>
+        </div>
+        <div class="q-feedback" role="status"></div>
+      </div>
+
+      <div id="quiz-summary" class="quiz-summary" role="status" aria-live="polite"></div>
+
+      <div class="actions-row">
+        <button type="button" id="submit-quiz-btn" class="btn btn-primary">送出選擇題並看解析</button>
+        <button type="button" id="reset-quiz-btn" class="btn btn-secondary">重新作答選擇題</button>
+      </div>
+    </section>
+
+    <!-- 第 5 題：文字省思與自身對應 -->
+    <section class="card" aria-labelledby="reflection-heading">
+      <h2 class="section-title" id="reflection-heading">三、寫下我的想法（文字省思題）</h2>
+      <p class="section-desc">
+        <strong>第 5 題：</strong>回想一次你最近覺得「快要脫窗」（非常生氣、焦慮，或是累到完全不想動）的經驗。當時發生了什麼事？如果下次再遇到類似狀況，你會把哪一個「情緒調節小方法」放進自己的百寶箱來幫助自己？
+      </p>
+
+      <div class="reflection-guide">
+        <strong>寫作小提示（可以參考這些方向，不用有壓力）：</strong>
+        <ul>
+          <li>當時發生了什麼事，讓你的心情突然變得很緊繃或低落？</li>
+          <li>你的身體有出現什麼訊號嗎？（例如：心跳加快、皺眉、很想逃避）</li>
+          <li>下次再遇到時，你可以做哪一件具體的小事來幫助自己回穩？（例如：慢呼吸、聽歌、找信任的大人或朋友說說話）</li>
+        </ul>
+      </div>
+
+      <textarea
+        id="reflection-input"
+        class="reflection-textarea"
+        placeholder="在這裡慢慢寫下你的經驗與想法..."
+        aria-label="第 5 題文字省思作答區"
+      ></textarea>
+      <div class="textarea-footer">
+        <span id="char-count">目前字數：0 字</span>
+        <span id="save-indicator">會自動暫存在這台裝置中</span>
+      </div>
+
+      <div class="actions-row">
+        <button type="button" id="copy-result-btn" class="btn btn-primary">複製完整作答成果</button>
+        <button type="button" id="print-btn" class="btn btn-secondary">列印／另存學習單 PDF</button>
+        <button type="button" id="clear-all-btn" class="btn btn-ghost">清除本頁內容</button>
+      </div>
+      <div id="export-toast" class="status-toast" role="status" aria-live="polite"></div>
+    </section>
+
+    <footer class="page-footer">
+      情緒教育學習網頁・參考版本 A（暖米紙張 × 鼠尾草綠）
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
